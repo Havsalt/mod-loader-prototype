@@ -1,0 +1,18 @@
+[project]
+name = "mod-loader"
+version = "0.1.0"
+description = "Mod loading demo"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.entry-points."game.mods"]
+# Mods should declare their name along the path to the mod class
+
+[tool.uv.workspace]
+members = [
+    "members/game",
+    "members/modding-tools",
+    "members/mods/*",
+]
+

@@ -1,0 +1,19 @@
+[project]
+name = "game"
+version = "0.1.0"
+description = "Game with mod loading"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "modding-tools",
+    "core",
+    "mod-a",
+    "mod-b",
+    "rich>=14.2.0",
+]
+
+[tool.uv.sources]
+core = { workspace = true }
+mod-a = { workspace = true }
+mod-b = { workspace = true }
+modding-tools = { workspace = true }

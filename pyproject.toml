@@ -3,6 +3,7 @@ name = "mod-loader"
 version = "0.1.0"
 description = "Mod loading demo"
 readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.13"
 dependencies = []
 
